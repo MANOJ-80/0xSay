@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=0xSay
+Comment=100% local, offline speech-to-text dictation
+Exec=0xsay ui
+Icon=audio-input-microphone
+Terminal=false
+Categories=AudioVideo;Utility;Accessibility;
+Keywords=voice;dictation;speech;whisper;stt;

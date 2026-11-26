@@ -1,0 +1,30 @@
+[package]
+name = "oxsay"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight, 100% local, offline speech-to-text dictation tool for Linux/Wayland"
+license = "MIT"
+
+[[bin]]
+name = "0xsay"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4.5", features = ["derive"] }
+dirs = "5.0"
+evdev = "0.12"
+ksni = "0.2"
+ort = { version = "2.0.0-rc.10", default-features = false, features = ["std", "download-binaries", "tls-rustls", "ndarray"] }
+ndarray = "0.17"
+regex = "1.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tempfile = "3.13"
+tokio = { version = "1.41", features = ["full"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+ureq = { version = "2.10", features = ["json"] }
+zbus = "5.1"
